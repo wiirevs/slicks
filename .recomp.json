@@ -1,0 +1,22 @@
+{
+  "game": "Slicks 'n' Slide",
+  "wikidata": "Q11893888",
+  "original": [
+    {
+      "region": "World",
+      "revision": "1.51 freeware (SLICKS.EXE)"
+    }
+  ],
+  "system": "DOS",
+  "type": "recomp",
+  "status": "released",
+  "targets": ["Wii"],
+  "toolchain": "WiiRevs",
+  "project": "Slicks 'n' Slide for Wii",
+  "approach": "The 16-bit real-mode DOS executable statically translated to C from Ghidra P-code; DOS, the BIOS, VGA, Sound Blaster, timer and keyboard recreated in a small runtime",
+  "notes": "Runs natively on a real Wii, launched with the Homebrew Channel. Up to four players on Wii Remotes (sideways, or with a Nunchuk), Classic Controllers and GameCube controllers; tilt steering; USB keyboard; the freeware game included.",
+  "tags": ["digitalfootmark", "racing", "wii"],
+  "maintainers": [{ "name": "WiiRevs", "link": "https://wiirevs.com" }],
+  "links": [{ "label": "WiiRevs", "url": "https://wiirevs.com" }],
+  "launchers": [{ "path": "slicks.zip", "in": "release", "format": "zip" }]
+}
