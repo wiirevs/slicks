@@ -22,7 +22,7 @@ Up to four players: each Wii Remote, or the GameCube controller in the same port
 
 Hold the Wii Remote sideways: the D-pad steers (or tilt it, after turning on Tilt Steering in the HOME menu), 1 accelerates, 2 brakes, and A or B fires. With a Nunchuk the stick steers, A accelerates, B brakes and Z fires. A Classic Controller steers with the D-pad or stick: a or ZR accelerates, b or ZL brakes, and x, y or R fires. A GameCube controller steers with the stick or D-pad: A or R accelerates, B or L brakes, and X or Y fires.
 
-In the game's menus the D-pad moves, 1 (A with a Nunchuk, on the Classic Controller or on the GameCube controller) chooses and 2 (B) goes back; + and - answer yes and no, and - leaves a race. A USB keyboard types players' names. HOME (Z+Start on the GameCube controller) opens the menu: controls, tilt steering, dead zones, picture filtering, volume, the game's speed, the computer cars' speed, and quit.
+In the game's menus the D-pad moves, 1 (A with a Nunchuk, on the Classic Controller or on the GameCube controller) chooses and 2 (B) goes back; + and - answer yes and no, and - leaves a race. A USB keyboard types players' names. HOME (Z on the GameCube controller) opens the menu: controls, tilt steering, dead zones, video (the console's own mode or 240p), picture width, picture filtering, volume, the game's speed, the computer cars' speed, and quit.
 
 The game's settings, players and records are saved to its folder.
 
